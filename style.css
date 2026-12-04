@@ -1,0 +1,94 @@
+
+ body   {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f0f1a;
+            color: #e8e8f0;
+            line-height: 1.8;
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        .cv-container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: #1b1b2f;
+            border-radius: 12px;
+            box-shadow: 0 5px 30px rgba(0,0,0,0.3);
+        }
+
+        .cv-header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            text-align: center;
+            padding: 40px 25px;
+            border-radius: 12px;
+        }
+
+        .cv-header h1 { margin: 0 0 10px; }
+        .cv-header h2 { margin: 0 0 15px; color: #4caf50; font-weight: normal; }
+
+        h2 { color: #4caf50; }
+
+        hr {
+            border: none;
+            border-top: 1px solid #2f2f4a;
+            margin: 25px 0;
+        }
+
+        figure { text-align: center; margin: 0; }
+
+        figure img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #4caf50;
+            box-shadow: 0 4px 35px rgb(174, 243, 176);
+        }
+
+        figcaption { font-size: 0.9rem; color: #9a9ab0; margin-top: 8px; }
+
+        .skills {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            display: inline-block;
+            background: #4caf50;
+            color: #0f0f1a;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.95rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #3a3a5a;
+            padding: 12px;
+            text-align: center;
+        }
+
+        thead th {
+            background-color: #4caf50;
+            color: #0f0f1a;
+        }
+
+        tbody tr:nth-child(even) { background-color: #23233b; }
+        tbody tr:nth-child(odd)  { background-color: #1b1b2f; }
+
+        a {
+            color: #4caf50;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: #81c784;
+            text-decoration: none;
+        }
